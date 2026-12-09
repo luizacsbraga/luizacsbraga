@@ -1,1 +1,17 @@
-## 
+## Olá
+
+
+<h2>🤖 Linguagens e Tecnologias</h2>
+
+<div align="left">
+  <img height="45" src="https://skillicons.dev/icons?i=python" alt="Python"/>
+  <img height="45" src="https://skillicons.dev/icons?i=java" alt="Java"/>
+  <img height="45" src="https://skillicons.dev/icons?i=javascript" alt="JavaScript"/>
+  <img height="45" src="https://skillicons.dev/icons?i=html" alt="HTML5"/>
+  <img height="45" src="https://skillicons.dev/icons?i=css" alt="CSS3"/>
+  <img height="45" src="https://skillicons.dev/icons?i=git" alt="Git"/>
+  <img height="45" src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
+  <img height="45" src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+  <img height="45" src="https://skillicons.dev/icons?i=mssql" alt="SQL Server"/>
+</div>
+
