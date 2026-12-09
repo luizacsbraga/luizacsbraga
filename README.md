@@ -1,22 +1,17 @@
 ## Olá
 
-
 <h2>🤖 Linguagens e Tecnologias</h2>
 
-<div align="left">
-  <img height="45" src="https://skillicons.dev/icons?i=python" alt="Python"/>
-  <img height="45" src="https://skillicons.dev/icons?i=java" alt="Java"/>
-  <img height="45" src="https://skillicons.dev/icons?i=javascript" alt="JavaScript"/>
-  <img height="45" src="https://skillicons.dev/icons?i=html" alt="HTML5"/>
-  <img height="45" src="https://skillicons.dev/icons?i=css" alt="CSS3"/>
-  <img height="45" src="https://skillicons.dev/icons?i=git" alt="Git"/>
-  <img height="45" src="https://skillicons.dev/icons?i=github" alt="GitHub"/>
-  <img height="45" src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
-  <img height="45" src="https://skillicons.dev/icons?i=mssql" alt="SQL Server"/>
-  <img height="45" src="https://skillicons.dev/icons?i=powerbi" alt="Power BI"/>
-  <img height="45" src="https://skillicons.dev/icons?i=excel" alt="Excel"/>
-  <img height="45" src="https://img.icons8.com/color/power-bi.png" alt="Power BI"/>
-  <img height="45" src="https://img.icons8.com/color/microsoft-excel-2019.png" alt="Microsoft Excel"/>
-</div>
-
-
+<p align="left">
+<img height="45" src="https://skillicons.dev/icons?i=python" />
+<img height="45" src="https://skillicons.dev/icons?i=java" />
+<img height="45" src="https://skillicons.dev/icons?i=javascript" />
+<img height="45" src="https://skillicons.dev/icons?i=html" />
+<img height="45" src="https://skillicons.dev/icons?i=css" />
+<img height="45" src="https://skillicons.dev/icons?i=git" />
+<img height="45" src="https://skillicons.dev/icons?i=github" />
+<img height="45" src="https://skillicons.dev/icons?i=mysql" />
+<img height="45" src="https://skillicons.dev/icons?i=mssql" />
+<img height="45" src="https://img.icons8.com/color/48/power-bi.png" />
+<img height="45" src="https://img.icons8.com/color/48/microsoft-excel-2019.png" />
+</p>
