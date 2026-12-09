@@ -15,8 +15,8 @@
   <img height="45" src="https://skillicons.dev/icons?i=mssql" alt="SQL Server"/>
   <img height="45" src="https://skillicons.dev/icons?i=powerbi" alt="Power BI"/>
   <img height="45" src="https://skillicons.dev/icons?i=excel" alt="Excel"/>
-  <img height="45" src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI"/>
-  <img height="45" src="https://img.icons8.com/color/48/microsoft-excel-2019.png" alt="Microsoft Excel"/>
+  <img height="45" src="https://img.icons8.com/color/power-bi.png" alt="Power BI"/>
+  <img height="45" src="https://img.icons8.com/color/microsoft-excel-2019.png" alt="Microsoft Excel"/>
 </div>
 
 
